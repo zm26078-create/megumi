@@ -1,2 +1,2 @@
-function sayhello61()｛alert('Hello, Function!');}        
-function saygoodbye62() {alert('Goodbye.');}
+functio sayhello61() {alert('Hello,Functio!');}
+functio saygoodbye62() {alert('Goodbye.');}

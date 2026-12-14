@@ -1,6 +1,6 @@
 var who66 = 'world';
 function sayhello66() {alert('Hello,'+ who66 +'!');}
-function someone66(x) {who66 = x;saywho66();}
+function someone(x) {who66 = x;saywho66();}
 
 function saywho66(){alert(who66 + 'こんにちは');}
 

@@ -1,4 +1,4 @@
-var who69 ='world';
+var who68 ='world';
 function sayhello68(){
   alert('Hello,' + documentgetElementById('who68').innerHTML +'!');
 }

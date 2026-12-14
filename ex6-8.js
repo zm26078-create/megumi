@@ -1,3 +1,4 @@
+var who69
 function sayhello68(){
   alert('Hello,' + documentgetElementById('who68').innerHTML +'!');
 }

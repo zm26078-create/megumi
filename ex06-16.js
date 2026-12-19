@@ -1,5 +1,5 @@
 function mes() {
-  aert("3秒立ちました!");
+  alert("3秒経ちました!");
 }
 
 function start616() {

@@ -1,5 +1,5 @@
 function gazo610()
 {document.getElementByld('who610').innerHTML=
-'<img src="./image/bulbon.gif" alt="フラワー">'
-'<img src="./image/bulbon.gif" alt="土管">';
+'<img src="./image/bulbon.webp" alt="フラワー">'
+'<img src="./image/bulbon.webp" alt="土管">';
 }
